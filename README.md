@@ -1,2 +1,1 @@
-# game-with-python
-A basic python code of bill splitting calculator
+# COME ON LETS SATART GAME WITH PYTHON 
